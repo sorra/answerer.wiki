@@ -60,4 +60,4 @@ public class TxInterceptor extends Interceptor {
   }
 }
 ```
-特点：this调用也能生效，而且性能肯定比Spring AOP高一点，但是功能没那么丰富，能否在某些场景取代Spring AOP呢？
+特点：this调用和final方法也能生效，而且性能肯定比Spring AOP高一点，但是功能没那么丰富，能否在某些场景取代Spring AOP呢？
